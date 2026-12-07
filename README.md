@@ -1,5 +1,5 @@
 # About Me:
-I am a senior at the University of Central Florida, double-majoring in Digital Media and Psychology with a focus on web and mobile application design and development. I'm passionate about transforming creative ideas into functional, user-centered solutions, applying human-centered principles to guide research, design, and development decisions.
+I am a graduate of the University of Central Florida as a double-major in Digital Media and Psychology with a focus on web and mobile application design and development. I'm passionate about transforming creative ideas into functional, user-centered solutions, applying human-centered principles to guide research, design, and development decisions.
 
 
 # Socials:
